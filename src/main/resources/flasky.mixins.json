@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.flasky.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ClientWorldMixin", "EntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
