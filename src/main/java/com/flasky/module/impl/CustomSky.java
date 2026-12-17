@@ -1,5 +1,7 @@
 package com.flasky.module.impl;
 
+import com.flasky.module.Module;
+
 import com.flasky.module.*;
 
 public class CustomSky extends Module {

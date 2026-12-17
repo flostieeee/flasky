@@ -1,5 +1,7 @@
 package com.flasky.module.impl;
 
+import com.flasky.module.Module;
+
 import com.flasky.module.*;
 import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.entity.Entity;
@@ -54,8 +56,8 @@ public class KillAura extends Module {
         return mc.world.getEntitiesByClass(LivingEntity.class, p.getBoundingBox().expand(range.value + 1), e -> valid(p, e, eye))
                 .stream()
                 .min(sort.get().equals("Health")
-                        ? Comparator.comparingDouble(LivingEntity::getHealth)
-                        : Comparator.comparingDouble(e -> distToBox(eye, e.getBoundingBox())))
+                        ? Comparator.<LivingEntity>comparingDouble(LivingEntity::getHealth)
+                        : Comparator.<LivingEntity>comparingDouble(e -> distToBox(eye, e.getBoundingBox())))
                 .orElse(null);
     }
 

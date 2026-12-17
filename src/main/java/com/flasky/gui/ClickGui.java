@@ -1,5 +1,7 @@
 package com.flasky.gui;
 
+import com.flasky.module.Module;
+
 import com.flasky.FlaskyClient;
 import com.flasky.module.*;
 import net.minecraft.client.gui.DrawContext;
